@@ -1,0 +1,25 @@
+# Data — large, regenerable, and not ours to redistribute (Kaggle CAFA5)
+data/
+
+# Trained model weights — large binaries, regenerable by running the notebooks
+models/
+*.pth
+*.pt
+*.ckpt
+
+# Embeddings, if they ever land outside data/
+*.feather
+
+# Python / Jupyter cruft
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets — never commit credentials
+kaggle.json
+.env
